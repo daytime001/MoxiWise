@@ -1,0 +1,185 @@
+/* 研究报告特定样式 */
+
+/* 报告标题区 */
+.report-hero {
+    background-color: #5a7302;
+    color: #fff;
+    padding: 60px 0;
+    margin-bottom: 40px;
+}
+
+.report-hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.report-meta {
+    text-align: center;
+    font-style: italic;
+}
+
+/* 报告内容布局 */
+.report-content {
+    padding-bottom: 80px;
+}
+
+.report-content .container {
+    display: flex;
+    gap: 40px;
+}
+
+.report-sidebar {
+    width: 25%;
+    flex-shrink: 0;
+}
+
+.report-article {
+    width: 75%;
+    padding-right: 20px;
+}
+
+/* 目录导航 */
+.toc {
+    background-color: #f0ece3;
+    border-radius: 10px;
+    padding: 25px;
+    position: sticky;
+    top: 100px;
+}
+
+.toc h3 {
+    color: #5a7302;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.toc ul {
+    list-style: none;
+}
+
+.toc li {
+    margin-bottom: 12px;
+}
+
+.toc a {
+    display: block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+.toc a:hover {
+    background-color: rgba(90, 115, 2, 0.1);
+    padding-left: 15px;
+}
+
+/* 文章样式 */
+.report-article section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e5e0d5;
+}
+
+.report-article section:last-child {
+    border-bottom: none;
+}
+
+.report-article h2 {
+    color: #5a7302;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #5a7302;
+    display: inline-block;
+}
+
+.report-article h3 {
+    color: #5a7302;
+    font-size: 1.4rem;
+    margin: 30px 0 15px;
+}
+
+.report-article p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    text-align: justify;
+    font-size: 1.05rem;
+}
+
+/* 图片样式 */
+.report-image {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.report-image img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.report-image .caption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* 列表样式 */
+.report-article ul,
+.report-article ol {
+    margin: 20px 0 20px 30px;
+    line-height: 1.8;
+}
+
+.report-article li {
+    margin-bottom: 10px;
+}
+
+/* 参考文献 */
+.references-list {
+    counter-reset: references;
+}
+
+.references-list li {
+    margin-bottom: 15px;
+    padding-left: 10px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* 响应式设计 */
+@media (max-width: 992px) {
+    .report-content .container {
+        flex-direction: column;
+    }
+
+    .report-sidebar,
+    .report-article {
+        width: 100%;
+    }
+
+    .report-sidebar {
+        margin-bottom: 40px;
+    }
+
+    .toc {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .report-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .report-article h2 {
+        font-size: 1.6rem;
+    }
+
+    .report-article h3 {
+        font-size: 1.3rem;
+    }
+}
